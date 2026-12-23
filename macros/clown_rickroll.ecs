@@ -1,0 +1,13 @@
+# CLOWN ESP32 - Rickroll por USB HID
+# Abre el navegador y enfoca la barra de direcciones antes de confirmar.
+LAYOUT en
+DELAY 1000
+KEY F6
+DELAY 300
+TEXT https://www.youtube.com/watch?v=dQw4w9WgXcQ
+KEY ENTER
+DELAY 500
+TEXT 
+KEY ENTER
+TEXT Nunca te van a abandonar... (demo)
+KEY ENTER
