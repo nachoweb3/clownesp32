@@ -1,0 +1,10 @@
+# CLOWN ESP32 - Fin de video
+LAYOUT en
+DELAY 800
+SPEED 25
+TEXT Gracias por ver CLOWN ESP32!
+KEY ENTER
+TEXT Suscribete y dale like.
+KEY ENTER
+TEXT (demo inofensiva)
+KEY ENTER

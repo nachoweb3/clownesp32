@@ -1,0 +1,10 @@
+# CLOWN ESP32 - Chiste malo
+LAYOUT en
+DELAY 800
+SPEED 25
+TEXT Por que el PC fue al medico?
+KEY ENTER
+TEXT Porque tenia un virus.
+KEY ENTER
+TEXT (CLOWN ESP32 - broma inofensiva)
+KEY ENTER

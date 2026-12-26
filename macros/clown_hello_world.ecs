@@ -1,0 +1,8 @@
+# CLOWN ESP32 - Saludo amistoso
+LAYOUT en
+DELAY 800
+SPEED 20
+TEXT Hola mundo! Soy el CLOWN ESP32.
+KEY ENTER
+TEXT Esto es una demo inofensiva de escritura HID.
+KEY ENTER

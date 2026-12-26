@@ -1,0 +1,10 @@
+# CLOWN ESP32 - Mensaje motivador
+LAYOUT en
+DELAY 800
+SPEED 25
+TEXT No te rindas, programador.
+KEY ENTER
+TEXT El bug de hoy es el aprendizaje de manana.
+KEY ENTER
+TEXT (CLOWN ESP32 - demo)
+KEY ENTER

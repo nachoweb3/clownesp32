@@ -1,0 +1,10 @@
+# CLOWN ESP32 - Gracias estilo meme
+LAYOUT en
+DELAY 800
+SPEED 30
+TEXT GRACIAS POR EL LIKE
+KEY ENTER
+TEXT (ahora tu PC dice tonterias) (demo)
+KEY ENTER
+TEXT CLOWN ESP32
+KEY ENTER
