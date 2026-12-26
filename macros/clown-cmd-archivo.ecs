@@ -1,0 +1,13 @@
+# CLOWN ESP32 - abre terminal, crea un archivo y lo muestra
+LAYOUT es
+DELAY 800
+KEY WIN+R
+DELAY 1200
+TEXT cmd
+KEY ENTER
+DELAY 2500
+TEXT echo Hola desde USB Lab CLOWN ESP32 > C:\\Users\\JER\\Desktop\\clown.txt
+KEY ENTER
+DELAY 800
+TEXT type C:\\Users\\JER\\Desktop\\clown.txt
+KEY ENTER
