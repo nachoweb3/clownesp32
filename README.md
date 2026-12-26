@@ -6,7 +6,7 @@ Todos los scripts son **inofensivos y solo visuales**. No cifran, no borran ni e
 ## Contenido
 - `menu.bat` - menu con numeros para lanzar cualquiera de los 50 scripts.
 - `scripts/` - 50 scripts PowerShell para Windows (bromas visuales).
-- `macros/` - 12 macros USB HID para el USB Lab del ELITEOS ESP32 NINJA.
+- `macros/` - 13 macros USB HID para el USB Lab del ELITEOS ESP32 NINJA.
 
 ## Demo
 
@@ -79,7 +79,7 @@ powershell -ExecutionPolicy Bypass -File scripts\01_rickroll_tabs.ps1
 | 49 | `49_fake_battery_charging.ps1` | Aviso falso de bateria cargando |
 | 50 | `50_clown_gracias.ps1` | Mensaje de gracias y suscribete |
 
-## Macros USB Lab (12)
+## Macros USB Lab (13)
 
 | # | Macro | Que hace |
 |---|-------|----------|
@@ -95,6 +95,7 @@ powershell -ExecutionPolicy Bypass -File scripts\01_rickroll_tabs.ps1
 | 10 | `clown_rickroll.ecs` | Escribe la URL del rickroll y pulsa Enter |
 | 11 | `clown_suscribete.ecs` | Escribe un mensaje de fin de video |
 | 12 | `clown_uwu.ecs` | Escribe "uwu" y "owo" |
+| 13 | `clown-cmd-archivo.ecs` | Abre la terminal, guarda un archivo en el Escritorio y lo muestra con type |
 
 ## Uso de las macros USB Lab
 1. Conecta el ESP32 y entra a `http://192.168.4.1/`.
